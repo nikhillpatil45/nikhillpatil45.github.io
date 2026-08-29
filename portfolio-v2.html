@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Nikhil Patil | Data Engineer | Python, SQL, Azure, Power BI</title>
+<meta name="description" content="Nikhil Patil - Data Engineer with 2+ years building ETL pipelines on Azure and Power BI dashboards. DP-700 and DP-600 certified. Pune, India.">
+<meta name="author" content="Nikhil Patil">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Nikhil Patil | Data Engineer">
+<meta property="og:description" content="Data Engineer with 2+ years on Azure. DP-700 and DP-600 certified.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>N</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:'Inter',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;background:#080E1A;color:#E2E8F0}
+:root{--a:#3B82F6;--g:#10B981;--am:#F59E0B;--bg:#080E1A;--bg2:#0D1527;--sf:#121C30;--sf2:#17223A;--bd:rgba(255,255,255,.06);--ba:rgba(59,130,246,.15);--t:#E2E8F0;--t2:#94A3B8;--t3:#64748B;--m:'JetBrains Mono',monospace;--mx:1100px;--r:10px;--nh:64px}
+a{color:var(--a);text-decoration:none}a:hover{color:#60A5FA}
+section{padding:100px 24px}
+.c{max-width:var(--mx);margin:0 auto}
+.ey{font-family:var(--m);font-size:.72rem;color:var(--a);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px;font-weight:600}
+.sh{font-size:1.75rem;font-weight:800;margin-bottom:48px;line-height:1.2}
+
+/* Scroll progress */
+#sp{position:fixed;top:0;left:0;height:3px;background:var(--a);z-index:200;width:0;pointer-events:none}
+
+/* Nav */
+#nav{position:fixed;top:0;width:100%;height:var(--nh);background:rgba(8,14,26,.88);backdrop-filter:blur(16px);z-index:150;border-bottom:1px solid var(--bd)}
+.ni{max-width:var(--mx);margin:0 auto;height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.nl{font-weight:800;font-size:1.05rem;color:var(--t)}.nl i{font-style:normal;color:var(--a)}
+.nk{display:flex;align-items:center;gap:6px;list-style:none}
+.nk a{display:block;padding:8px 14px;color:var(--t2);font-size:.82rem;font-weight:500;border-radius:6px;transition:color .2s,background .2s}
+.nk a:hover,.nk a.ac{color:var(--a);background:rgba(59,130,246,.06)}
+.nk a:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.nr{background:var(--a)!important;color:#fff!important;font-weight:600!important}
+.nr:hover{background:#2563EB!important}
+#hb{display:none;background:none;border:none;cursor:pointer;padding:8px;color:var(--t)}
+#hb svg{width:24px;height:24px;stroke:currentColor;stroke-width:2;fill:none}
+#hb:focus-visible{outline:2px solid var(--a);outline-offset:2px;border-radius:4px}
+@media(max-width:768px){.nk{position:fixed;top:var(--nh);left:0;right:0;bottom:0;flex-direction:column;background:var(--bg);padding:32px 24px;gap:4px;transform:translateX(100%);transition:transform .3s ease}.nk.open{transform:translateX(0)}.nk a{font-size:1rem;padding:14px 16px}#hb{display:block}}
+
+/* Hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:calc(var(--nh) + 40px);padding-bottom:60px;position:relative}
+.hero::after{content:'';position:absolute;top:0;right:0;width:50%;height:60%;background:radial-gradient(ellipse at 80% 20%,rgba(59,130,246,.06),transparent 70%);pointer-events:none}
+.hc{position:relative;z-index:1}
+.hn{font-size:clamp(2.2rem,5.5vw,3.6rem);font-weight:800;line-height:1.08;margin-bottom:8px;letter-spacing:-.02em}
+.hrl{font-size:clamp(1rem,2.5vw,1.3rem);color:var(--a);font-weight:600;margin-bottom:6px}
+.hsk{font-family:var(--m);font-size:.82rem;color:var(--t3);margin-bottom:20px}
+.hd{font-size:1rem;color:var(--t2);max-width:560px;line-height:1.75;margin-bottom:36px}
+.hbs{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:56px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;border-radius:7px;font-size:.85rem;font-weight:600;border:none;cursor:pointer;transition:all .2s}
+.btn:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.bf{background:var(--a);color:#fff}.bf:hover{background:#2563EB;transform:translateY(-1px)}
+.bo{background:transparent;color:var(--t);border:1.5px solid var(--t3)}.bo:hover{border-color:var(--a);color:var(--a)}
+.hst{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:640px}
+.sv{font-family:var(--m);font-size:1.7rem;font-weight:700;color:var(--g);line-height:1}
+.sl{font-size:.73rem;color:var(--t3);margin-top:5px;line-height:1.4}
+@media(max-width:520px){.hst{grid-template-columns:repeat(2,1fr)}}
+
+/* About */
+.ab{background:var(--bg2)}
+.ag{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:start}
+.atx{color:var(--t2);font-size:.92rem;line-height:1.85}.atx p+p{margin-top:16px}
+.asb{display:flex;flex-direction:column;gap:14px}
+.ic{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:16px 18px;display:flex;align-items:center;gap:14px}
+.ii{width:40px;height:40px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:var(--m);font-size:.68rem;font-weight:600;color:var(--a);background:rgba(59,130,246,.08);border:1px solid var(--ba)}
+.ic h4{font-size:.82rem;font-weight:600;line-height:1.3}.ic p{font-size:.72rem;color:var(--t2)}
+@media(max-width:768px){.ag{grid-template-columns:1fr}}
+
+/* Skills */
+.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sc{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:22px}
+.sc h3{font-size:.75rem;font-weight:700;color:var(--a);text-transform:uppercase;letter-spacing:1px;margin-bottom:14px}
+.tgs{display:flex;flex-wrap:wrap;gap:7px}
+.tgs span{padding:5px 12px;border-radius:5px;font-size:.73rem;font-weight:500;color:var(--t);background:rgba(255,255,255,.04);border:1px solid var(--bd);transition:border-color .2s}
+.tgs span:hover{border-color:var(--ba)}
+@media(max-width:768px){.sg{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.sg{grid-template-columns:1fr}}
+
+/* Experience */
+.ex{background:var(--bg2)}
+.tl{position:relative;padding-left:28px}
+.tl::before{content:'';position:absolute;left:5px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,var(--a),var(--g))}
+.ti{position:relative;margin-bottom:16px}
+.ti::before{content:'';position:absolute;left:-26px;top:10px;width:10px;height:10px;border-radius:50%;background:var(--a);border:2px solid var(--bg2)}
+.ti .ro{font-size:1.05rem;font-weight:700}
+.ti .co{font-size:.85rem;color:var(--a);margin-bottom:2px}
+.ti .pe{font-family:var(--m);font-size:.72rem;color:var(--t3);margin-bottom:14px}
+.ti ul{list-style:none}.ti ul li{position:relative;padding-left:16px;margin-bottom:10px;font-size:.86rem;color:var(--t2);line-height:1.65}
+.ti ul li::before{content:'>';position:absolute;left:0;color:var(--a);font-weight:700;font-family:var(--m);font-size:.8rem}
+
+/* Projects */
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.pc{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);overflow:hidden;transition:border-color .3s,transform .3s}
+.pc:hover{border-color:var(--ba);transform:translateY(-2px)}
+.pbd{padding:28px}
+.pc h3{font-size:1rem;font-weight:700;margin-bottom:4px}
+.pp{font-family:var(--m);font-size:.7rem;color:var(--t3);margin-bottom:14px}
+.pm{font-family:var(--m);font-size:1.5rem;font-weight:700;color:var(--g);margin-bottom:4px}
+.pml{font-size:.72rem;color:var(--t3);margin-bottom:14px}
+.pds{font-size:.84rem;color:var(--t2);line-height:1.7;margin-bottom:16px}
+.ptg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.ptg span{padding:3px 9px;border-radius:4px;font-size:.68rem;font-weight:500;color:var(--g);background:rgba(16,185,129,.07);border:1px solid rgba(16,185,129,.12)}
+.arb{background:none;border:1px solid var(--bd);color:var(--t2);padding:8px 16px;border-radius:6px;font-size:.78rem;font-weight:500;cursor:pointer;transition:all .2s;font-family:inherit}
+.arb:hover{border-color:var(--a);color:var(--a)}.arb:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.ard{display:none;margin-top:16px;padding:20px;background:var(--bg);border-radius:8px;border:1px solid var(--bd)}
+.ard.open{display:block}
+.arf{display:flex;flex-direction:column;align-items:center;gap:0}
+.arn{padding:8px 20px;border-radius:6px;font-size:.73rem;font-weight:600;text-align:center;min-width:140px;font-family:var(--m)}
+.arn.s{background:rgba(245,158,11,.08);color:var(--am);border:1px solid rgba(245,158,11,.2)}
+.arn.p{background:rgba(59,130,246,.08);color:var(--a);border:1px solid var(--ba)}
+.arn.d{background:rgba(16,185,129,.08);color:var(--g);border:1px solid rgba(16,185,129,.15)}
+.arn.o{background:rgba(168,85,247,.08);color:#A855F7;border:1px solid rgba(168,85,247,.15)}
+.arw{color:var(--t3);font-size:.68rem;padding:3px 0;font-family:var(--m)}
+@media(max-width:680px){.pg{grid-template-columns:1fr}}
+
+/* Certs */
+.crs{background:var(--bg2)}
+.crg{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.crc{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:32px;text-align:center}
+.crb{font-family:var(--m);font-size:1.8rem;font-weight:700;color:var(--a);margin-bottom:6px}
+.crc h3{font-size:.95rem;font-weight:700;margin-bottom:4px}.crc p{font-size:.78rem;color:var(--t2)}
+@media(max-width:520px){.crg{grid-template-columns:1fr}}
+
+/* Footer */
+footer{border-top:1px solid var(--bd);padding:64px 24px 32px}
+footer .c{text-align:center}
+footer h2{font-size:1.5rem;font-weight:800;margin-bottom:6px}
+footer .su{color:var(--t2);font-size:.88rem;margin-bottom:28px}
+.cr2{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.cit{display:inline-flex;align-items:center;gap:7px;color:var(--t2);font-size:.84rem;padding:6px 12px;border-radius:6px;transition:color .2s}
+.cit:hover{color:var(--a);background:rgba(59,130,246,.05)}
+.cit:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.cit svg{width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none}
+.ceb{background:none;border:none;cursor:pointer;color:var(--t3);font-size:.68rem;padding:2px 6px;border-radius:3px;font-family:var(--m);transition:color .2s}
+.ceb:hover{color:var(--a)}
+footer .cp2{font-size:.72rem;color:var(--t3);margin-top:20px}
+
+/* Back to top */
+#btt{position:fixed;bottom:24px;right:24px;width:40px;height:40px;border-radius:8px;background:var(--sf);border:1px solid var(--bd);color:var(--t2);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,background .2s;z-index:90}
+#btt.show{opacity:1;pointer-events:auto}
+#btt:hover{background:var(--a);color:#fff;border-color:var(--a)}
+#btt:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+#btt svg{width:18px;height:18px;stroke:currentColor;stroke-width:2.5;fill:none}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.rv.vi{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div id="sp"></div>
+
+<nav id="nav"><div class="ni">
+<a href="#" class="nl" aria-label="Home">Nikhil<i>.</i></a>
+<button id="hb" aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+<ul class="nk" id="nk"><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#certs">Certs</a></li><li><a href="#contact">Contact</a></li><li><a href="mailto:patilnikhil2505@gmail.com" class="nr">Hire Me</a></li></ul>
+</div></nav>
+
+<section class="hero" id="hero"><div class="c hc">
+<p class="ey">Data Engineer</p>
+<h1 class="hn">Nikhil Patil</h1>
+<p class="hrl">Data Engineer &amp; Power BI Developer</p>
+<p class="hsk">Python &middot; SQL &middot; Azure &middot; Databricks &middot; Fabric &middot; Power BI</p>
+<p class="hd">Building reliable data pipelines, scalable data platforms, and business-ready analytics. 2+ years on Azure, shipping ETL and dashboards for real business teams.</p>
+<div class="hbs">
+<a href="#projects" class="btn bf">View Projects</a>
+<a href="https://linkedin.com/in/patilnikhill" target="_blank" rel="noopener noreferrer" class="btn bo">LinkedIn</a>
+<a href="mailto:patilnikhil2505@gmail.com" class="btn bo">Contact</a>
+</div>
+<div class="hst">
+<div><div class="sv">60%</div><div class="sl">Reporting effort reduced</div></div>
+<div><div class="sv">12&#8594;4s</div><div class="sl">Dashboard load time</div></div>
+<div><div class="sv">45%</div><div class="sl">ETL processing faster</div></div>
+<div><div class="sv">100%</div><div class="sl">Source reconciliation</div></div>
+</div>
+</div></section>
+
+<section id="about" class="ab"><div class="c rv">
+<p class="ey">About</p><h2 class="sh">What I do</h2>
+<div class="ag">
+<div class="atx">
+<p>I'm a Data Engineer based in Pune, India, with 2+ years at Bee Logical Software Solutions. My work splits between building ETL pipelines (Azure Data Factory, Databricks, PySpark, Delta Lake) and building Power BI dashboards that make data useful to decision-makers.</p>
+<p>I've worked end-to-end on health insurance data (claims, policy, member records) and project management financial data (cost, resource utilization, revenue). I'm comfortable gathering requirements from stakeholders, and I'm comfortable debugging a SQL join returning double the rows it should.</p>
+<p>I hold two Microsoft certifications (DP-700 and DP-600), use Git and Azure DevOps for everything, and ship in two-week Agile sprints.</p>
+</div>
+<div class="asb">
+<div class="ic"><div class="ii">DP7</div><div><h4>DP-700</h4><p>Fabric Data Engineer</p></div></div>
+<div class="ic"><div class="ii">DP6</div><div><h4>DP-600</h4><p>Fabric Analytics Engineer</p></div></div>
+<div class="ic"><div class="ii">B.E.</div><div><h4>Engineering</h4><p>SPPU, Pune &middot; 2019-2023</p></div></div>
+<div class="ic"><div class="ii">2+</div><div><h4>Years Experience</h4><p>Jul 2024 &mdash; Present</p></div></div>
+</div>
+</div>
+</div></section>
+
+<section id="skills"><div class="c rv">
+<p class="ey">Technical Skills</p><h2 class="sh">Tools I use</h2>
+<div class="sg">
+<div class="sc"><h3>Programming</h3><div class="tgs"><span>Python</span><span>SQL</span><span>PySpark</span><span>T-SQL</span><span>Spark SQL</span><span>DAX</span><span>M</span></div></div>
+<div class="sc"><h3>Data Engineering</h3><div class="tgs"><span>ETL / ELT</span><span>Data Pipelines</span><span>Data Validation</span><span>Incremental Loading</span><span>Data Modeling</span><span>Data Warehousing</span></div></div>
+<div class="sc"><h3>Azure</h3><div class="tgs"><span>Data Factory</span><span>Databricks</span><span>ADLS Gen2</span><span>Fabric</span><span>Delta Lake</span><span>DevOps</span></div></div>
+<div class="sc"><h3>Databases</h3><div class="tgs"><span>SQL Server</span><span>Snowflake</span><span>PostgreSQL</span><span>MySQL</span></div></div>
+<div class="sc"><h3>BI &amp; Reporting</h3><div class="tgs"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Semantic Models</span><span>RLS</span><span>Tableau</span></div></div>
+<div class="sc"><h3>DevOps &amp; Tools</h3><div class="tgs"><span>Git</span><span>GitHub</span><span>Azure DevOps</span><span>CI/CD</span><span>JIRA</span><span>Agile</span></div></div>
+</div>
+</div></section>
+
+<section id="experience" class="ex"><div class="c rv">
+<p class="ey">Experience</p><h2 class="sh">Where I've worked</h2>
+<div class="tl"><div class="ti">
+<div class="ro">Jr. Data Engineer</div>
+<div class="co">Bee Logical Software Solutions &middot; Pune</div>
+<div class="pe">Jul 2024 &mdash; Present</div>
+<ul>
+<li>Built ETL pipelines on Azure Data Factory and Databricks (PySpark, Spark SQL) ingesting data from 6+ sources into Delta Lake; cut processing time by 45%.</li>
+<li>Wrote Python and SQL to clean, transform, and reconcile datasets across SQL Server, Snowflake, and Databricks; added row-count and control-total checks.</li>
+<li>Built Power BI dashboards and semantic models using DAX and star schema for 5 business teams; cut manual reporting effort by 60%.</li>
+<li>Reduced Power BI dashboard load time from 12s to 4s (67% faster) by tuning the data model and incremental refresh.</li>
+<li>Configured Power BI Service, gateways, and Row-Level Security for 20+ users across 3 roles.</li>
+<li>Gathered requirements and shipped in two-week Agile sprints using Git and Azure DevOps.</li>
+</ul>
+</div></div>
+</div></section>
+
+<section id="projects"><div class="c rv">
+<p class="ey">Projects</p><h2 class="sh">What I've built</h2>
+<div class="pg">
+
+<div class="pc"><div class="pbd">
+<h3>Executive Project Management Platform</h3>
+<div class="pp">Jul 2024 &mdash; Present</div>
+<div class="pm">12s &#8594; 4s</div>
+<div class="pml">Dashboard load time after tuning</div>
+<p class="pds">Built the full pipeline and reporting layer &mdash; ingestion from SQL Server and Snowflake through ADF and Databricks into Delta Lake, star schema modeling, and Power BI dashboards. Automated 8 hours per week of manual KPI reporting. RLS for 20+ users.</p>
+<div class="ptg"><span>ADF</span><span>Databricks</span><span>PySpark</span><span>SQL Server</span><span>Snowflake</span><span>Delta Lake</span><span>Power BI</span><span>DAX</span></div>
+<button class="arb" onclick="toggleArch(this)" aria-expanded="false">View Architecture</button>
+<div class="ard"><div class="arf">
+<div class="arn s">SQL Server + Snowflake</div><div class="arw">&#8595;</div>
+<div class="arn p">Azure Data Factory</div><div class="arw">&#8595;</div>
+<div class="arn p">Databricks / PySpark</div><div class="arw">&#8595;</div>
+<div class="arn d">Delta Lake (Bronze &#8594; Silver &#8594; Gold)</div><div class="arw">&#8595;</div>
+<div class="arn d">Star Schema Model</div><div class="arw">&#8595;</div>
+<div class="arn o">Power BI Dashboards</div><div class="arw">&#8595;</div>
+<div class="arn o">Business Users (20+ with RLS)</div>
+</div></div>
+</div></div>
+
+<div class="pc"><div class="pbd">
+<h3>IRYS Insurtech &mdash; Health Insurance Analytics</h3>
+<div class="pp">Oct 2025 &mdash; Present</div>
+<div class="pm">100%</div>
+<div class="pml">Source reconciliation accuracy</div>
+<p class="pds">Built Bronze / Silver / Gold pipelines in Databricks and Fabric for claims, policy, and member data. Delivered Power BI reporting on the Gold layer. Validated every output against source control totals. Automated Python-based extraction saving 3 hours per week.</p>
+<div class="ptg"><span>Databricks</span><span>Fabric</span><span>Delta Lake</span><span>PySpark</span><span>SQL</span><span>Python</span><span>Power BI</span></div>
+<button class="arb" onclick="toggleArch(this)" aria-expanded="false">View Architecture</button>
+<div class="ard"><div class="arf">
+<div class="arn s">Source Systems (Claims, Policy, Member)</div><div class="arw">&#8595;</div>
+<div class="arn p">Databricks / PySpark</div><div class="arw">&#8595;</div>
+<div class="arn d">Bronze (Raw)</div><div class="arw">&#8595;</div>
+<div class="arn d">Silver (Cleaned)</div><div class="arw">&#8595;</div>
+<div class="arn d">Gold (Curated &mdash; Fabric Lakehouse)</div><div class="arw">&#8595;</div>
+<div class="arn o">Power BI Reports</div>
+</div></div>
+</div></div>
+
+</div>
+</div></section>
+
+<section id="certs" class="crs"><div class="c rv">
+<p class="ey">Certifications</p><h2 class="sh">Credentials</h2>
+<div class="crg">
+<div class="crc"><div class="crb">DP-700</div><h3>Fabric Data Engineer Associate</h3><p>Microsoft Certified &middot; Feb 2026</p></div>
+<div class="crc"><div class="crb">DP-600</div><h3>Fabric Analytics Engineer Associate</h3><p>Microsoft Certified</p></div>
+</div>
+</div></section>
+
+<footer id="contact"><div class="c rv">
+<h2>Let's connect</h2>
+<p class="su">Open to Data Engineer and Power BI Developer roles &mdash; Pune, Bangalore, Mumbai, or Remote.</p>
+<div class="cr2">
+<a href="mailto:patilnikhil2505@gmail.com" class="cit"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>patilnikhil2505@gmail.com</a>
+<button class="ceb" id="cpb" aria-label="Copy email">[copy]</button>
+<a href="tel:+917391961145" class="cit"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.11 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>+91 7391961145</a>
+<a href="https://linkedin.com/in/patilnikhill" target="_blank" rel="noopener noreferrer" class="cit"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+</div>
+<a href="mailto:patilnikhil2505@gmail.com" class="btn bf">Get in Touch</a>
+<p class="cp2">&copy; 2026 Nikhil Patil</p>
+</div></footer>
+
+<button id="btt" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+<script>
+// Mobile nav
+var hb=document.getElementById('hb'),nk=document.getElementById('nk');
+hb.onclick=function(){var o=nk.classList.toggle('open');hb.setAttribute('aria-expanded',o)};
+nk.querySelectorAll('a').forEach(function(a){a.onclick=function(){nk.classList.remove('open');hb.setAttribute('aria-expanded','false')}});
+
+// Scroll progress
+var sp=document.getElementById('sp');
+window.addEventListener('scroll',function(){var h=document.documentElement;sp.style.width=h.scrollTop/(h.scrollHeight-h.clientHeight)*100+'%'},{passive:true});
+
+// Active nav
+var secs=document.querySelectorAll('section[id]'),nas=document.querySelectorAll('#nk a[href^="#"]');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){nas.forEach(function(a){a.classList.remove('ac')});var a=document.querySelector('#nk a[href="#'+e.target.id+'"]');if(a)a.classList.add('ac')}})},{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(function(s){io.observe(s)});
+
+// Reveal
+var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('vi')})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){ro.observe(el)});
+
+// Back to top
+var btt=document.getElementById('btt');
+window.addEventListener('scroll',function(){btt.classList.toggle('show',window.scrollY>600)},{passive:true});
+
+// Architecture toggle
+function toggleArch(b){var d=b.nextElementSibling;var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Hide Architecture':'View Architecture'}
+
+// Copy email
+document.getElementById('cpb').onclick=function(){var b=this;navigator.clipboard.writeText('patilnikhil2505@gmail.com').then(function(){b.textContent='copied!';setTimeout(function(){b.textContent='[copy]'},2000)})};
+</script>
+</body>
+</html>
